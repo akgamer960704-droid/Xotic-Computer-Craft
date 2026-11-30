@@ -1334,7 +1334,7 @@ public class XoticDesktopScreen extends AbstractContainerScreen<XoticDesktopMenu
         if (v == (long) v) {
             return String.format(Locale.ROOT, "%d", (long) v);
         }
-        return String.format(Locale.ROOT, "%.6f", v).replaceAll("0+$", "").replaceAll("\.$", "");
+        return String.format(Locale.ROOT, "%.6f", v).replaceAll("0+$", "").replaceAll("\\.$", "");
     }
 
     // ==========================================================================
