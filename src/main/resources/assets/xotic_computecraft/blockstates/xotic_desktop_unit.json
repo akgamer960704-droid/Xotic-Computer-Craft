@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "xotic_computecraft:block/xotic_desktop_unit" },
+    "facing=east":  { "model": "xotic_computecraft:block/xotic_desktop_unit", "y": 90 },
+    "facing=south": { "model": "xotic_computecraft:block/xotic_desktop_unit", "y": 180 },
+    "facing=west":  { "model": "xotic_computecraft:block/xotic_desktop_unit", "y": 270 }
+  }
+}

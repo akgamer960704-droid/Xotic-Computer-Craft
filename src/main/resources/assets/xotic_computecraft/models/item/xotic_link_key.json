@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "xotic_computecraft:item/xotic_link_key"
+  }
+}

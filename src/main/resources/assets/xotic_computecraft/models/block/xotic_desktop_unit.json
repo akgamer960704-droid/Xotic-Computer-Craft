@@ -1,0 +1,89 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "xotic_computecraft:block/xotic_desktop_chassis",
+    "chassis": "xotic_computecraft:block/xotic_desktop_chassis",
+    "screen": "xotic_computecraft:block/xotic_desktop_screen",
+    "back": "xotic_computecraft:block/xotic_desktop_back",
+    "keyboard": "xotic_computecraft:block/xotic_desktop_keyboard"
+  },
+  "elements": [
+    {
+      "name": "desk_dock_base",
+      "from": [1.5, 0, 2],
+      "to": [14.5, 2, 14],
+      "faces": {
+        "north": { "uv": [0, 12, 16, 16], "texture": "#chassis" },
+        "south": { "uv": [0, 12, 16, 16], "texture": "#back" },
+        "east":  { "uv": [0, 12, 16, 16], "texture": "#chassis" },
+        "west":  { "uv": [0, 12, 16, 16], "texture": "#chassis" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#chassis" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#chassis" }
+      }
+    },
+    {
+      "name": "mini_keyboard",
+      "from": [2.2, 2, 2.6],
+      "to": [11.2, 2.6, 5.6],
+      "faces": {
+        "north": { "uv": [0, 14, 16, 16], "texture": "#chassis" },
+        "south": { "uv": [0, 14, 16, 16], "texture": "#chassis" },
+        "east":  { "uv": [0, 14, 16, 16], "texture": "#chassis" },
+        "west":  { "uv": [0, 14, 16, 16], "texture": "#chassis" },
+        "up":    { "uv": [0, 2, 16, 14], "texture": "#keyboard" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#chassis" }
+      }
+    },
+    {
+      "name": "wireless_mouse",
+      "from": [12.0, 2, 3.2],
+      "to": [13.8, 2.7, 5.2],
+      "faces": {
+        "north": { "uv": [10, 10, 14, 14], "texture": "#chassis" },
+        "south": { "uv": [10, 10, 14, 14], "texture": "#chassis" },
+        "east":  { "uv": [10, 10, 14, 14], "texture": "#chassis" },
+        "west":  { "uv": [10, 10, 14, 14], "texture": "#chassis" },
+        "up":    { "uv": [12, 0, 16, 4], "texture": "#keyboard" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#chassis" }
+      }
+    },
+    {
+      "name": "monitor_stand_neck",
+      "from": [6.5, 2, 9.2],
+      "to": [9.5, 6.2, 11.2],
+      "faces": {
+        "north": { "uv": [5, 4, 11, 12], "texture": "#chassis" },
+        "south": { "uv": [5, 4, 11, 12], "texture": "#chassis" },
+        "east":  { "uv": [5, 4, 9, 12], "texture": "#chassis" },
+        "west":  { "uv": [5, 4, 9, 12], "texture": "#chassis" },
+        "up":    { "uv": [5, 4, 11, 8], "texture": "#chassis" },
+        "down":  { "uv": [5, 4, 11, 8], "texture": "#chassis" }
+      }
+    },
+    {
+      "name": "monitor_housing",
+      "from": [1, 5, 7.2],
+      "to": [15, 14.8, 9.8],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#chassis" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#back" },
+        "east":  { "uv": [0, 0, 4, 16], "texture": "#chassis" },
+        "west":  { "uv": [0, 0, 4, 16], "texture": "#chassis" },
+        "up":    { "uv": [0, 0, 16, 4], "texture": "#chassis" },
+        "down":  { "uv": [0, 0, 16, 4], "texture": "#chassis" }
+      }
+    },
+    {
+      "name": "monitor_glow_screen",
+      "from": [1.6, 5.8, 7.0],
+      "to": [14.4, 14.2, 7.25],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#screen" },
+        "east":  { "uv": [0, 0, 1, 16], "texture": "#chassis" },
+        "west":  { "uv": [0, 0, 1, 16], "texture": "#chassis" },
+        "up":    { "uv": [0, 0, 16, 1], "texture": "#chassis" },
+        "down":  { "uv": [0, 0, 16, 1], "texture": "#chassis" }
+      }
+    }
+  ]
+}

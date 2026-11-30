@@ -1,0 +1,29 @@
+{
+  "itemGroup.xotic_computecraft.xotic_cc_main_tab": "Xotic Computer Craft",
+  "block.xotic_computecraft.xotic_desktop_unit": "Xotic Desktop Computer",
+  "item.xotic_computecraft.xotic_link_key": "Nexus Link Key",
+
+  "gui.xotic_computecraft.nexus_search": "Filter linked blocks...",
+  "gui.xotic_computecraft.nexus_empty": "No linked blocks yet. Use the Nexus Link Key!",
+  "gui.xotic_computecraft.nexus_no_match": "No matching blocks found.",
+
+  "tooltip.xotic_computecraft.key_idle_hint": "Shift + Right-Click a UI block to capture its interface.",
+  "tooltip.xotic_computecraft.key_stored_name": "Stored Link: %s",
+  "tooltip.xotic_computecraft.key_stored_pos": "Coords: [%s, %s, %s]",
+  "tooltip.xotic_computecraft.key_transfer_hint": "Right-Click a Xotic Desktop Computer to load.",
+
+  "message.xotic_computecraft.captured_block": "Captured '%s' [%s, %s, %s] — Right-click a Xotic Desktop Computer.",
+  "message.xotic_computecraft.linked_to_computer": "Loaded '%s' into Nexus Connect (%s linked).",
+  "message.xotic_computecraft.key_empty": "Nexus Link Key is empty. Shift + Right-Click a UI block first.",
+  "message.xotic_computecraft.not_linkable": "This block does not expose a linkable UI.",
+  "message.xotic_computecraft.cannot_link_self": "Cannot link a Xotic Desktop Computer to itself.",
+  "message.xotic_computecraft.already_linked": "This block is already stored on this computer.",
+  "message.xotic_computecraft.computer_full": "Nexus Connect storage is full (max %s blocks).",
+  "message.xotic_computecraft.wrong_dimension": "Linked block must be in the same dimension as the computer.",
+  "message.xotic_computecraft.chunk_unloaded": "Target block's chunk is not currently loaded.",
+  "message.xotic_computecraft.block_missing": "The linked block is no longer present.",
+  "message.xotic_computecraft.lectern_no_book": "This lectern has no book placed on it.",
+  "message.xotic_computecraft.computer_too_far": "Move closer to the Xotic Desktop Computer.",
+  "message.xotic_computecraft.entry_not_found": "Linked block entry was not found.",
+  "message.xotic_computecraft.open_failed": "Could not open this block's UI."
+}
