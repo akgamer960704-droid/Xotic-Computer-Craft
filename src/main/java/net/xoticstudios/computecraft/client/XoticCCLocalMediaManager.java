@@ -325,7 +325,7 @@ public final class XoticCCLocalMediaManager {
 
     private static Path launchOsFilePicker(String title) {
         String os = System.getProperty("os.name", "").toLowerCase(Locale.ROOT);
-        String safeTitle = title.replace("'", "").replace(""", "");
+        String safeTitle = title.replace("'", "").replace("\"", "");
         try {
             ProcessBuilder pb;
             if (os.contains("win")) {
@@ -338,7 +338,7 @@ public final class XoticCCLocalMediaManager {
                 pb = new ProcessBuilder("powershell", "-NoProfile", "-Sta", "-Command", psScript);
             } else if (os.contains("mac")) {
                 pb = new ProcessBuilder("osascript", "-e",
-                        "POSIX path of (choose file with prompt "" + safeTitle + "" of type {"public.png", "public.jpeg"})");
+                        "POSIX path of (choose file with prompt \"" + safeTitle + "\" of type {\"public.png\", \"public.jpeg\"})");
             } else {
                 pb = new ProcessBuilder("zenity", "--file-selection",
                         "--title=" + safeTitle,
